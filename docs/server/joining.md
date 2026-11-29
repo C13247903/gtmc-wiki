@@ -12,7 +12,7 @@
 
 1. 点击 [auth.gtmc.top/signup](https://auth.gtmc.top/signup) 跳转到注册页
 2. 目前只支持 `@gtiit.edu.cn` 学校邮箱，其他邮箱会被拒绝
-3. 去邮箱获取六位数邮箱验证吗（如果没有，请检查垃圾邮件）
+3. 去邮箱获取六位数邮箱验证码（如果没有，请检查垃圾邮件）
 
 请牢记密码，该账号可同时用于登录 [GTMC 论坛](https://forum.gtmc.top/) 和 [GTMC 皮肤站](https://skin.gtmc.top/)
 
